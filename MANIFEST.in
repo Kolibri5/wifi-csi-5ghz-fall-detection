@@ -1,0 +1,4 @@
+include src/native/radio_core/Cargo.toml
+include src/native/radio_core/Cargo.lock
+recursive-include src/native/radio_core/src *.rs
+recursive-include src/native/radio_core/crates *.toml *.rs

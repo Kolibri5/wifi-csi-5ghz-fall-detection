@@ -1,0 +1,74 @@
+menu "CSI transmitter"
+
+choice CSI_BAND
+    prompt "Wi-Fi band"
+    default CSI_BAND_2G
+    help
+        The fallback band used until a USB-provisioned profile is present.
+
+config CSI_BAND_2G
+    bool "2.4 GHz"
+
+config CSI_BAND_5G
+    bool "5 GHz (ESP32-C5 only)"
+
+endchoice
+
+config CSI_CHANNEL
+    int "Wi-Fi channel"
+    range 1 14
+    default 6
+    help
+        Safe 2.4 GHz fallback channel used before USB provisioning. A
+        provisioned profile replaces this value at runtime.
+
+config CSI_TX_POWER_QUARTER_DBM
+    int "Maximum sensing transmit power (quarter dBm)"
+    range 8 80
+    default 44
+    help
+        Initial limit is 44 (11 dBm). The driver quantizes supported levels.
+        Lower power can reduce link margin; verify CSI delivery at the actual
+        receiver positions. This is not a measured board-temperature limit.
+
+config CSI_DIAGNOSTIC_HT20
+    bool "Diagnostic HT20 sensing (not HE20 collection)"
+    default n
+    help
+        Isolate Wi-Fi PHY problems using HT20 instead of the collection HE20
+        PHY. Status explicitly reports ht20 and normal BLE collection rejects
+        this diagnostic image. This does not change the provisioned profile.
+
+config CSI_PEER_RETRY_BACKOFF_MS
+    int "Retry spacing for unreachable sensing peers (milliseconds)"
+    range 0 1000
+    default 100
+    help
+        After a failed MAC acknowledgement, probe that peer again after this
+        interval. Successful peers keep the sensing rate. Grant ownership and
+        registered slot order never change. This bounds airtime spent on
+        disconnected peers; actual submissions remain explicit in round logs.
+
+config CSI_CONTROL_TIMEOUT_MS
+    int "Host control lease timeout (milliseconds)"
+    range 1000 10000
+    default 3000
+    help
+        Stop sensing and turn off the transmitter Wi-Fi radio if valid host
+        clock/control requests stop arriving. Normal host clock polling is 1 Hz.
+
+config CSI_SEND_MAC
+    string "Transmitter MAC address"
+    default "1a:00:00:00:00:00"
+    help
+        Locally administered MAC used by the sensing transmitter. Enter six
+        hexadecimal octets separated by colons.
+
+config CSI_USB_CONTROL
+    bool "USB profile provisioning control"
+    default y
+    help
+        Expose discovery and staged radio-profile provisioning over the
+        native USB Serial/JTAG interface.
+
+endmenu

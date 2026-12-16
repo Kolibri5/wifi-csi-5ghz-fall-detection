@@ -1,0 +1,2 @@
+# Retired BLE overlay. Use sdkconfig.defaults for the gateway transport.
+CONFIG_BT_ENABLED=n

@@ -1,0 +1,1283 @@
+{
+  "model": {
+    "model_id": "pcspec_gru-6s",
+    "architecture": "M4_mstcn_attn + A5_arch_reg_focal_hn3",
+    "params": 142484,
+    "sha256": "102fc1ccc265b64c1e8a65d22419d209feff53a6a9e68ead85c785ff197040ab",
+    "normalizer_sha256": "c7c92afe696ba40be3e725ee5e9f76a8c39daa18b8116a6a866d18aeb6a24150"
+  },
+  "subjects": [
+    {
+      "subject": "subject_c",
+      "group": "returning",
+      "trial_dir": "subject_c/native-20261214T004704816799Z",
+      "pred_dirs": [
+        "subject_c/native-20261214T004704816799Z"
+      ],
+      "tau": 0.8870947957038879,
+      "calibration_top3": [
+        {
+          "prompt": "stand to walk",
+          "score": 0.9857825040817261
+        },
+        {
+          "prompt": "stand to sit",
+          "score": 0.9616621732711792
+        },
+        {
+          "prompt": "sit to stand",
+          "score": 0.8125274181365967
+        }
+      ],
+      "calibration_min": 0.002266357885673642,
+      "trial_duration_median_s": 4.3258525,
+      "trial_scored_windows_rate": 0.9374749498997996,
+      "stream_published_windows": 16928,
+      "stream_scored_windows": 12588,
+      "stream_scored_rate": 0.7436200378071833,
+      "rx_median_coverage": [
+        0.7881972789764404,
+        0.7881972789764404,
+        0.7882142663002014,
+        0.7881802916526794
+      ],
+      "front_end_median_ms": 4.462149999999999,
+      "onnx_inference_median_ms": 1.2080005,
+      "onnx_inference_p90_ms": 1.5968,
+      "pub_age_median_ms": 1212.6254855,
+      "k1": {
+        "n": 60,
+        "tp": 23,
+        "fn": 1,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.9583333333333334,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9787234042553191,
+        "accuracy": 0.9833333333333333,
+        "balanced_accuracy": 0.9791666666666667,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "median_delay_s": 3.403812333,
+        "p90_delay_s": 3.6419466
+      },
+      "k4": {
+        "n": 60,
+        "tp": 23,
+        "fn": 1,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.9583333333333334,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9787234042553191,
+        "accuracy": 0.9833333333333333,
+        "balanced_accuracy": 0.9791666666666667,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "median_delay_s": 4.153812333,
+        "p90_delay_s": 4.994628333
+      },
+      "errors": [
+        {
+          "subject": "subject_c",
+          "group": "returning",
+          "item_id": 49,
+          "name": "walk_to_fall (back -> side #1)",
+          "true_label": "fall",
+          "tau": 0.8870947957038879,
+          "peak_score": 0.8028610944747925,
+          "max_consecutive_hits": 0,
+          "scored_windows": 41,
+          "published_windows": 41,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Near-threshold / <4 consecutive hops"
+        }
+      ]
+    },
+    {
+      "subject": "subject_b",
+      "group": "returning",
+      "trial_dir": "subject_b/merged-60",
+      "pred_dirs": [
+        "subject_b/native-20261214T051415808887Z",
+        "subject_b/native-20261214T062957779947Z"
+      ],
+      "tau": 0.7460881769657135,
+      "calibration_top3": [
+        {
+          "prompt": "walk to stand",
+          "score": 0.858385443687439
+        },
+        {
+          "prompt": "sit to stand",
+          "score": 0.7488194108009338
+        },
+        {
+          "prompt": "sit to walk",
+          "score": 0.7433569431304932
+        }
+      ],
+      "calibration_min": 0.0032152796629816294,
+      "trial_duration_median_s": 8.032652500000001,
+      "trial_scored_windows_rate": 0.7758671805514379,
+      "stream_published_windows": 21638,
+      "stream_scored_windows": 14003,
+      "stream_scored_rate": 0.647148534984749,
+      "rx_median_coverage": [
+        0.7786281108856201,
+        0.7881065607070923,
+        0.7773185968399048,
+        0.7745634913444519
+      ],
+      "front_end_median_ms": 4.6202,
+      "onnx_inference_median_ms": 1.2171,
+      "onnx_inference_p90_ms": 1.5987,
+      "pub_age_median_ms": 1212.527375,
+      "k1": {
+        "n": 60,
+        "tp": 21,
+        "fn": 3,
+        "fp": 6,
+        "tn": 30,
+        "recall": 0.875,
+        "fpr": 0.16666666666666666,
+        "specificity": 0.8333333333333334,
+        "precision": 0.7777777777777778,
+        "f1": 0.823529411764706,
+        "accuracy": 0.85,
+        "balanced_accuracy": 0.8541666666666667,
+        "roc_auc": 0.9236111111111112,
+        "pr_auc": 0.9217552700258057,
+        "median_delay_s": 4.1536045,
+        "p90_delay_s": 4.9570225
+      },
+      "k4": {
+        "n": 60,
+        "tp": 19,
+        "fn": 5,
+        "fp": 2,
+        "tn": 34,
+        "recall": 0.7916666666666666,
+        "fpr": 0.05555555555555555,
+        "specificity": 0.9444444444444444,
+        "precision": 0.9047619047619048,
+        "f1": 0.8444444444444444,
+        "accuracy": 0.8833333333333333,
+        "balanced_accuracy": 0.8680555555555556,
+        "roc_auc": 0.9236111111111112,
+        "pr_auc": 0.9217552700258057,
+        "median_delay_s": 5.0634475,
+        "p90_delay_s": 5.7070225
+      },
+      "errors": [
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 2,
+          "name": "walk_to_stand (right #1)",
+          "true_label": "non_fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.9650638103485107,
+          "max_consecutive_hits": 2,
+          "scored_windows": 56,
+          "published_windows": 56,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Low-confidence fall pattern"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 5,
+          "name": "walk_to_stand (front #2)",
+          "true_label": "non_fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.8902415633201599,
+          "max_consecutive_hits": 1,
+          "scored_windows": 49,
+          "published_windows": 56,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Low-confidence fall pattern"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 8,
+          "name": "stand_to_walk (right #1)",
+          "true_label": "non_fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.8061856627464294,
+          "max_consecutive_hits": 1,
+          "scored_windows": 56,
+          "published_windows": 56,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 11,
+          "name": "stand_to_walk (front #2)",
+          "true_label": "non_fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.9527672529220581,
+          "max_consecutive_hits": 5,
+          "scored_windows": 56,
+          "published_windows": 56,
+          "outcome_k1": "FP",
+          "outcome_k4": "FP",
+          "category": "Non-fall multi-hop burst (k=4 FP)"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 23,
+          "name": "stand_to_sit (right #2)",
+          "true_label": "non_fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.7656403183937073,
+          "max_consecutive_hits": 1,
+          "scored_windows": 35,
+          "published_windows": 56,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Partial RF coverage drop + near threshold"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 29,
+          "name": "sit_to_walk (front #2)",
+          "true_label": "non_fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.8794519305229187,
+          "max_consecutive_hits": 4,
+          "scored_windows": 57,
+          "published_windows": 57,
+          "outcome_k1": "FP",
+          "outcome_k4": "FP",
+          "category": "Non-fall multi-hop burst (k=4 FP)"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 39,
+          "name": "sit_to_fall (right -> front #1)",
+          "true_label": "fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.6524356603622437,
+          "max_consecutive_hits": 0,
+          "scored_windows": 57,
+          "published_windows": 57,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 42,
+          "name": "sit_to_fall (back -> side #2)",
+          "true_label": "fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.8638668060302734,
+          "max_consecutive_hits": 1,
+          "scored_windows": 32,
+          "published_windows": 57,
+          "outcome_k1": "TP",
+          "outcome_k4": "FN",
+          "category": "Partial RF coverage drop + near threshold"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 43,
+          "name": "sit_to_fall (left -> front #1)",
+          "true_label": "fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.7158078551292419,
+          "max_consecutive_hits": 0,
+          "scored_windows": 57,
+          "published_windows": 57,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 46,
+          "name": "walk_to_fall (front -> side #2)",
+          "true_label": "fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.8441750407218933,
+          "max_consecutive_hits": 2,
+          "scored_windows": 37,
+          "published_windows": 56,
+          "outcome_k1": "TP",
+          "outcome_k4": "FN",
+          "category": "Partial RF coverage drop + near threshold"
+        },
+        {
+          "subject": "subject_b",
+          "group": "returning",
+          "item_id": 49,
+          "name": "walk_to_fall (back -> side #1)",
+          "true_label": "fall",
+          "tau": 0.7460881769657135,
+          "peak_score": 0.0066048153676092625,
+          "max_consecutive_hits": 0,
+          "scored_windows": 2,
+          "published_windows": 56,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Heavy RF coverage drop during fall"
+        }
+      ]
+    },
+    {
+      "subject": "subject_a",
+      "group": "returning",
+      "trial_dir": "subject_a/native-20261214T235317924213Z",
+      "pred_dirs": [
+        "subject_a/native-20261214T235317924213Z"
+      ],
+      "tau": 0.7724467813968658,
+      "calibration_top3": [
+        {
+          "prompt": "stand to sit",
+          "score": 0.9488826990127563
+        },
+        {
+          "prompt": "walk to sit",
+          "score": 0.8810468912124634
+        },
+        {
+          "prompt": "stand to walk",
+          "score": 0.6638466715812683
+        }
+      ],
+      "calibration_min": 0.0031309311743825674,
+      "trial_duration_median_s": 4.498972,
+      "trial_scored_windows_rate": 0.9833265555103701,
+      "stream_published_windows": 15922,
+      "stream_scored_windows": 15613,
+      "stream_scored_rate": 0.9805928903404095,
+      "rx_median_coverage": [
+        0.792301595211029,
+        0.7923469543457031,
+        0.7922675609588623,
+        0.7894898056983948
+      ],
+      "front_end_median_ms": 4.781701,
+      "onnx_inference_median_ms": 1.2388,
+      "onnx_inference_p90_ms": 1.643,
+      "pub_age_median_ms": 1216.431571,
+      "k1": {
+        "n": 60,
+        "tp": 24,
+        "fn": 0,
+        "fp": 0,
+        "tn": 36,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "median_delay_s": 3.256291929,
+        "p90_delay_s": 4.074361429
+      },
+      "k4": {
+        "n": 60,
+        "tp": 23,
+        "fn": 1,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.9583333333333334,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9787234042553191,
+        "accuracy": 0.9833333333333333,
+        "balanced_accuracy": 0.9791666666666667,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "median_delay_s": 4.003452429,
+        "p90_delay_s": 4.824361429
+      },
+      "errors": [
+        {
+          "subject": "subject_a",
+          "group": "returning",
+          "item_id": 48,
+          "name": "walk_to_fall (right -> front #2)",
+          "true_label": "fall",
+          "tau": 0.7724467813968658,
+          "peak_score": 0.9823163151741028,
+          "max_consecutive_hits": 3,
+          "scored_windows": 23,
+          "published_windows": 46,
+          "outcome_k1": "TP",
+          "outcome_k4": "FN",
+          "category": "Heavy RF coverage drop during fall"
+        }
+      ]
+    },
+    {
+      "subject": "subject_e",
+      "group": "unseen",
+      "trial_dir": "subject_e/native-20261214T103009687336Z",
+      "pred_dirs": [
+        "subject_e/native-20261214T103009687336Z"
+      ],
+      "tau": 0.859319657087326,
+      "calibration_top3": [
+        {
+          "prompt": "sit to stand",
+          "score": 0.9267801642417908
+        },
+        {
+          "prompt": "walk to stand",
+          "score": 0.9099813103675842
+        },
+        {
+          "prompt": "sit to walk",
+          "score": 0.8086580038070679
+        }
+      ],
+      "calibration_min": 0.07659414410591125,
+      "trial_duration_median_s": 4.4972195,
+      "trial_scored_windows_rate": 0.9837991089509923,
+      "stream_published_windows": 18675,
+      "stream_scored_windows": 16137,
+      "stream_scored_rate": 0.8640963855421687,
+      "rx_median_coverage": [
+        0.7895578145980835,
+        0.7895634770393372,
+        0.7908333539962769,
+        0.7881916165351868
+      ],
+      "front_end_median_ms": 5.0034,
+      "onnx_inference_median_ms": 1.1961,
+      "onnx_inference_p90_ms": 1.5703,
+      "pub_age_median_ms": 1215.0185,
+      "k1": {
+        "n": 60,
+        "tp": 22,
+        "fn": 2,
+        "fp": 2,
+        "tn": 34,
+        "recall": 0.9166666666666666,
+        "fpr": 0.05555555555555555,
+        "specificity": 0.9444444444444444,
+        "precision": 0.9166666666666666,
+        "f1": 0.9166666666666666,
+        "accuracy": 0.9333333333333333,
+        "balanced_accuracy": 0.9305555555555556,
+        "roc_auc": 0.9826388888888888,
+        "pr_auc": 0.9809661835748793,
+        "median_delay_s": 3.3370455000000003,
+        "p90_delay_s": 4.0178335
+      },
+      "k4": {
+        "n": 60,
+        "tp": 22,
+        "fn": 2,
+        "fp": 2,
+        "tn": 34,
+        "recall": 0.9166666666666666,
+        "fpr": 0.05555555555555555,
+        "specificity": 0.9444444444444444,
+        "precision": 0.9166666666666666,
+        "f1": 0.9166666666666666,
+        "accuracy": 0.9333333333333333,
+        "balanced_accuracy": 0.9305555555555556,
+        "roc_auc": 0.9826388888888888,
+        "pr_auc": 0.9809661835748793,
+        "median_delay_s": 4.0870455,
+        "p90_delay_s": 4.7678335
+      },
+      "errors": [
+        {
+          "subject": "subject_e",
+          "group": "unseen",
+          "item_id": 4,
+          "name": "walk_to_stand (left #1)",
+          "true_label": "non_fall",
+          "tau": 0.859319657087326,
+          "peak_score": 0.9041820764541626,
+          "max_consecutive_hits": 4,
+          "scored_windows": 43,
+          "published_windows": 43,
+          "outcome_k1": "FP",
+          "outcome_k4": "FP",
+          "category": "Non-fall multi-hop burst (k=4 FP)"
+        },
+        {
+          "subject": "subject_e",
+          "group": "unseen",
+          "item_id": 24,
+          "name": "stand_to_sit (back #2)",
+          "true_label": "non_fall",
+          "tau": 0.859319657087326,
+          "peak_score": 0.9692469835281372,
+          "max_consecutive_hits": 9,
+          "scored_windows": 40,
+          "published_windows": 40,
+          "outcome_k1": "FP",
+          "outcome_k4": "FP",
+          "category": "Non-fall multi-hop burst (k=4 FP)"
+        },
+        {
+          "subject": "subject_e",
+          "group": "unseen",
+          "item_id": 46,
+          "name": "walk_to_fall (front -> side #2)",
+          "true_label": "fall",
+          "tau": 0.859319657087326,
+          "peak_score": 0.48300546407699585,
+          "max_consecutive_hits": 0,
+          "scored_windows": 41,
+          "published_windows": 41,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Low-confidence fall pattern"
+        },
+        {
+          "subject": "subject_e",
+          "group": "unseen",
+          "item_id": 60,
+          "name": "stand_to_fall (left -> back #2)",
+          "true_label": "fall",
+          "tau": 0.859319657087326,
+          "peak_score": 0.8389983773231506,
+          "max_consecutive_hits": 0,
+          "scored_windows": 40,
+          "published_windows": 40,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Near-threshold / <4 consecutive hops"
+        }
+      ]
+    },
+    {
+      "subject": "subject_f",
+      "group": "unseen",
+      "trial_dir": "subject_f/native-20261215T063330360996Z",
+      "pred_dirs": [
+        "subject_f/native-20261215T063330360996Z"
+      ],
+      "tau": 0.8365260362625122,
+      "calibration_top3": [
+        {
+          "prompt": "sit to walk",
+          "score": 0.9145665168762207
+        },
+        {
+          "prompt": "walk to sit",
+          "score": 0.8638982772827148
+        },
+        {
+          "prompt": "stand to walk",
+          "score": 0.8091537952423096
+        }
+      ],
+      "calibration_min": 0.010941717773675919,
+      "trial_duration_median_s": 3.9832265,
+      "trial_scored_windows_rate": 0.9893660531697341,
+      "stream_published_windows": 12165,
+      "stream_scored_windows": 11775,
+      "stream_scored_rate": 0.967940813810111,
+      "rx_median_coverage": [
+        0.7922675609588623,
+        0.7923072576522827,
+        0.7908957004547119,
+        0.7909013628959656
+      ],
+      "front_end_median_ms": 5.0003,
+      "onnx_inference_median_ms": 1.2391,
+      "onnx_inference_p90_ms": 1.5998,
+      "pub_age_median_ms": 1215.534,
+      "k1": {
+        "n": 60,
+        "tp": 22,
+        "fn": 2,
+        "fp": 3,
+        "tn": 33,
+        "recall": 0.9166666666666666,
+        "fpr": 0.08333333333333333,
+        "specificity": 0.9166666666666666,
+        "precision": 0.88,
+        "f1": 0.8979591836734694,
+        "accuracy": 0.9166666666666666,
+        "balanced_accuracy": 0.9166666666666666,
+        "roc_auc": 0.9907407407407407,
+        "pr_auc": 0.9878747795414462,
+        "median_delay_s": 3.56145,
+        "p90_delay_s": 4.10403
+      },
+      "k4": {
+        "n": 60,
+        "tp": 22,
+        "fn": 2,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.9166666666666666,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9565217391304348,
+        "accuracy": 0.9666666666666667,
+        "balanced_accuracy": 0.9583333333333333,
+        "roc_auc": 0.9907407407407407,
+        "pr_auc": 0.9878747795414462,
+        "median_delay_s": 4.341129499999999,
+        "p90_delay_s": 5.119598
+      },
+      "errors": [
+        {
+          "subject": "subject_f",
+          "group": "unseen",
+          "item_id": 7,
+          "name": "stand_to_walk (front #1)",
+          "true_label": "non_fall",
+          "tau": 0.8365260362625122,
+          "peak_score": 0.8699775338172913,
+          "max_consecutive_hits": 1,
+          "scored_windows": 41,
+          "published_windows": 41,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_f",
+          "group": "unseen",
+          "item_id": 9,
+          "name": "stand_to_walk (back #1)",
+          "true_label": "non_fall",
+          "tau": 0.8365260362625122,
+          "peak_score": 0.8767656683921814,
+          "max_consecutive_hits": 1,
+          "scored_windows": 42,
+          "published_windows": 42,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_f",
+          "group": "unseen",
+          "item_id": 27,
+          "name": "sit_to_walk (back #1)",
+          "true_label": "non_fall",
+          "tau": 0.8365260362625122,
+          "peak_score": 0.8833850026130676,
+          "max_consecutive_hits": 1,
+          "scored_windows": 45,
+          "published_windows": 45,
+          "outcome_k1": "FP",
+          "outcome_k4": "TN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_f",
+          "group": "unseen",
+          "item_id": 52,
+          "name": "walk_to_fall (left -> side #2)",
+          "true_label": "fall",
+          "tau": 0.8365260362625122,
+          "peak_score": 0.7964487075805664,
+          "max_consecutive_hits": 0,
+          "scored_windows": 44,
+          "published_windows": 44,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Near-threshold / <4 consecutive hops"
+        },
+        {
+          "subject": "subject_f",
+          "group": "unseen",
+          "item_id": 58,
+          "name": "stand_to_fall (back -> side #2)",
+          "true_label": "fall",
+          "tau": 0.8365260362625122,
+          "peak_score": 0.8062994480133057,
+          "max_consecutive_hits": 0,
+          "scored_windows": 40,
+          "published_windows": 40,
+          "outcome_k1": "FN",
+          "outcome_k4": "FN",
+          "category": "Near-threshold / <4 consecutive hops"
+        }
+      ]
+    }
+  ],
+  "aggregates": {
+    "returning": {
+      "subjects": 3,
+      "trials": 180,
+      "pooled_k1": {
+        "n": 180,
+        "tp": 68,
+        "fn": 4,
+        "fp": 6,
+        "tn": 102,
+        "recall": 0.9444444444444444,
+        "fpr": 0.05555555555555555,
+        "specificity": 0.9444444444444444,
+        "precision": 0.918918918918919,
+        "f1": 0.9315068493150684,
+        "accuracy": 0.9444444444444444,
+        "balanced_accuracy": 0.9444444444444444,
+        "roc_auc": 0.9805812757201646,
+        "pr_auc": 0.9823343262156681,
+        "median_delay_s": 3.4799429665000003,
+        "p90_delay_s": 4.6453405
+      },
+      "pooled_k4": {
+        "n": 180,
+        "tp": 65,
+        "fn": 7,
+        "fp": 2,
+        "tn": 106,
+        "recall": 0.9027777777777778,
+        "fpr": 0.018518518518518517,
+        "specificity": 0.9814814814814815,
+        "precision": 0.9701492537313433,
+        "f1": 0.9352517985611511,
+        "accuracy": 0.95,
+        "balanced_accuracy": 0.9421296296296297,
+        "roc_auc": 0.9805812757201646,
+        "pr_auc": 0.9823343262156681,
+        "median_delay_s": 4.2591425,
+        "p90_delay_s": 5.3953405
+      },
+      "macro_k1": {
+        "recall": {
+          "mean": 0.9444444444444445,
+          "sd": 0.05196746370519363
+        },
+        "fpr": {
+          "mean": 0.05555555555555555,
+          "sd": 0.07856742013183861
+        },
+        "precision": {
+          "mean": 0.9259259259259259,
+          "sd": 0.10475656017578482
+        },
+        "f1": {
+          "mean": 0.934084272006675,
+          "sd": 0.07865518090145801
+        },
+        "accuracy": {
+          "mean": 0.9444444444444443,
+          "sd": 0.06712803318663652
+        },
+        "roc_auc": {
+          "mean": 0.9745370370370371,
+          "sd": 0.03601006756042601
+        },
+        "median_delay_s": {
+          "mean": 3.6045695873333337,
+          "sd": 0.3928698418002682
+        }
+      },
+      "macro_k4": {
+        "recall": {
+          "mean": 0.9027777777777778,
+          "sd": 0.07856742013183865
+        },
+        "fpr": {
+          "mean": 0.018518518518518517,
+          "sd": 0.026189140043946204
+        },
+        "precision": {
+          "mean": 0.9682539682539683,
+          "sd": 0.04489566864676492
+        },
+        "f1": {
+          "mean": 0.9339637509850275,
+          "sd": 0.06329970870196357
+        },
+        "accuracy": {
+          "mean": 0.9499999999999998,
+          "sd": 0.04714045207910316
+        },
+        "roc_auc": {
+          "mean": 0.9745370370370371,
+          "sd": 0.03601006756042601
+        },
+        "median_delay_s": {
+          "mean": 4.406904087333333,
+          "sd": 0.46828692395419047
+        }
+      }
+    },
+    "unseen": {
+      "subjects": 2,
+      "trials": 120,
+      "pooled_k1": {
+        "n": 120,
+        "tp": 44,
+        "fn": 4,
+        "fp": 5,
+        "tn": 67,
+        "recall": 0.9166666666666666,
+        "fpr": 0.06944444444444445,
+        "specificity": 0.9305555555555556,
+        "precision": 0.8979591836734694,
+        "f1": 0.9072164948453607,
+        "accuracy": 0.925,
+        "balanced_accuracy": 0.9236111111111112,
+        "roc_auc": 0.9846643518518519,
+        "pr_auc": 0.9809325381700136,
+        "median_delay_s": 3.378626,
+        "p90_delay_s": 4.10403
+      },
+      "pooled_k4": {
+        "n": 120,
+        "tp": 44,
+        "fn": 4,
+        "fp": 2,
+        "tn": 70,
+        "recall": 0.9166666666666666,
+        "fpr": 0.027777777777777776,
+        "specificity": 0.9722222222222222,
+        "precision": 0.9565217391304348,
+        "f1": 0.9361702127659574,
+        "accuracy": 0.95,
+        "balanced_accuracy": 0.9444444444444444,
+        "roc_auc": 0.9846643518518519,
+        "pr_auc": 0.9809325381700136,
+        "median_delay_s": 4.128626000000001,
+        "p90_delay_s": 4.9915835
+      },
+      "macro_k1": {
+        "recall": {
+          "mean": 0.9166666666666666,
+          "sd": 0.0
+        },
+        "fpr": {
+          "mean": 0.06944444444444445,
+          "sd": 0.013888888888888888
+        },
+        "precision": {
+          "mean": 0.8983333333333333,
+          "sd": 0.018333333333333313
+        },
+        "f1": {
+          "mean": 0.907312925170068,
+          "sd": 0.009353741496598622
+        },
+        "accuracy": {
+          "mean": 0.925,
+          "sd": 0.00833333333333336
+        },
+        "roc_auc": {
+          "mean": 0.9866898148148148,
+          "sd": 0.00405092592592593
+        },
+        "median_delay_s": {
+          "mean": 3.44924775,
+          "sd": 0.11220224999999973
+        }
+      },
+      "macro_k4": {
+        "recall": {
+          "mean": 0.9166666666666666,
+          "sd": 0.0
+        },
+        "fpr": {
+          "mean": 0.027777777777777776,
+          "sd": 0.027777777777777776
+        },
+        "precision": {
+          "mean": 0.9583333333333333,
+          "sd": 0.041666666666666685
+        },
+        "f1": {
+          "mean": 0.9365942028985508,
+          "sd": 0.01992753623188409
+        },
+        "accuracy": {
+          "mean": 0.95,
+          "sd": 0.016666666666666663
+        },
+        "roc_auc": {
+          "mean": 0.9866898148148148,
+          "sd": 0.00405092592592593
+        },
+        "median_delay_s": {
+          "mean": 4.2140875,
+          "sd": 0.12704199999999943
+        }
+      }
+    },
+    "overall": {
+      "subjects": 5,
+      "trials": 300,
+      "pooled_k1": {
+        "n": 300,
+        "tp": 112,
+        "fn": 8,
+        "fp": 11,
+        "tn": 169,
+        "recall": 0.9333333333333333,
+        "fpr": 0.06111111111111111,
+        "specificity": 0.9388888888888889,
+        "precision": 0.9105691056910569,
+        "f1": 0.9218106995884775,
+        "accuracy": 0.9366666666666666,
+        "balanced_accuracy": 0.9361111111111111,
+        "roc_auc": 0.9831944444444445,
+        "pr_auc": 0.982249013114366,
+        "median_delay_s": 3.41167775,
+        "p90_delay_s": 4.412565
+      },
+      "pooled_k4": {
+        "n": 300,
+        "tp": 109,
+        "fn": 11,
+        "fp": 4,
+        "tn": 176,
+        "recall": 0.9083333333333333,
+        "fpr": 0.022222222222222223,
+        "specificity": 0.9777777777777777,
+        "precision": 0.9646017699115044,
+        "f1": 0.9356223175965666,
+        "accuracy": 0.95,
+        "balanced_accuracy": 0.9430555555555555,
+        "roc_auc": 0.9831944444444445,
+        "pr_auc": 0.982249013114366,
+        "median_delay_s": 4.2008195,
+        "p90_delay_s": 5.3718335
+      },
+      "macro_k1": {
+        "recall": {
+          "mean": 0.9333333333333333,
+          "sd": 0.042491829279939886
+        },
+        "fpr": {
+          "mean": 0.0611111111111111,
+          "sd": 0.06186404847588913
+        },
+        "precision": {
+          "mean": 0.9148888888888889,
+          "sd": 0.08307545283775185
+        },
+        "f1": {
+          "mean": 0.9233757332720323,
+          "sd": 0.06260182652547563
+        },
+        "accuracy": {
+          "mean": 0.9366666666666668,
+          "sd": 0.053124591501697425
+        },
+        "roc_auc": {
+          "mean": 0.9793981481481481,
+          "sd": 0.028636420544800187
+        },
+        "median_delay_s": {
+          "mean": 3.5424408524,
+          "sd": 0.32161115508693133
+        }
+      },
+      "macro_k4": {
+        "recall": {
+          "mean": 0.9083333333333334,
+          "sd": 0.06123724356957947
+        },
+        "fpr": {
+          "mean": 0.02222222222222222,
+          "sd": 0.02721655269759087
+        },
+        "precision": {
+          "mean": 0.9642857142857142,
+          "sd": 0.04390259265377566
+        },
+        "f1": {
+          "mean": 0.9350159317504367,
+          "sd": 0.05064202977474277
+        },
+        "accuracy": {
+          "mean": 0.95,
+          "sd": 0.038005847503304595
+        },
+        "roc_auc": {
+          "mean": 0.9793981481481481,
+          "sd": 0.028636420544800187
+        },
+        "median_delay_s": {
+          "mean": 4.3297774524,
+          "sd": 0.38334609756419347
+        }
+      }
+    }
+  },
+  "clean_rf_4subj_k4": {
+    "n": 240,
+    "tp": 90,
+    "fn": 6,
+    "fp": 2,
+    "tn": 142,
+    "recall": 0.9375,
+    "fpr": 0.013888888888888888,
+    "specificity": 0.9861111111111112,
+    "precision": 0.9782608695652174,
+    "f1": 0.9574468085106383,
+    "accuracy": 0.9666666666666667,
+    "balanced_accuracy": 0.9618055555555556,
+    "roc_auc": 0.9947193287037037,
+    "pr_auc": 0.9925658364402792,
+    "median_delay_s": 4.12063405,
+    "p90_delay_s": 5.145965429
+  },
+  "per_activity": [
+    {
+      "activity": "sit_to_fall",
+      "true_label": "fall",
+      "n": 40,
+      "k1_hits": 38,
+      "k4_hits": 37,
+      "returning_k4_hits": 21,
+      "returning_n": 24,
+      "unseen_k4_hits": 16,
+      "unseen_n": 16,
+      "median_peak_score": 0.9877364635467529
+    },
+    {
+      "activity": "sit_to_stand",
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_hits": 0,
+      "k4_hits": 0,
+      "returning_k4_hits": 0,
+      "returning_n": 18,
+      "unseen_k4_hits": 0,
+      "unseen_n": 12,
+      "median_peak_score": 0.015966936014592648
+    },
+    {
+      "activity": "sit_to_walk",
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_hits": 2,
+      "k4_hits": 1,
+      "returning_k4_hits": 1,
+      "returning_n": 18,
+      "unseen_k4_hits": 0,
+      "unseen_n": 12,
+      "median_peak_score": 0.13735168427228928
+    },
+    {
+      "activity": "stand_to_fall",
+      "true_label": "fall",
+      "n": 40,
+      "k1_hits": 38,
+      "k4_hits": 38,
+      "returning_k4_hits": 24,
+      "returning_n": 24,
+      "unseen_k4_hits": 14,
+      "unseen_n": 16,
+      "median_peak_score": 0.9860285818576813
+    },
+    {
+      "activity": "stand_to_sit",
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_hits": 2,
+      "k4_hits": 1,
+      "returning_k4_hits": 0,
+      "returning_n": 18,
+      "unseen_k4_hits": 1,
+      "unseen_n": 12,
+      "median_peak_score": 0.08345772698521614
+    },
+    {
+      "activity": "stand_to_walk",
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_hits": 4,
+      "k4_hits": 1,
+      "returning_k4_hits": 1,
+      "returning_n": 18,
+      "unseen_k4_hits": 0,
+      "unseen_n": 12,
+      "median_peak_score": 0.25131019949913025
+    },
+    {
+      "activity": "walk_to_fall",
+      "true_label": "fall",
+      "n": 40,
+      "k1_hits": 36,
+      "k4_hits": 34,
+      "returning_k4_hits": 20,
+      "returning_n": 24,
+      "unseen_k4_hits": 14,
+      "unseen_n": 16,
+      "median_peak_score": 0.9855155050754547
+    },
+    {
+      "activity": "walk_to_sit",
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_hits": 0,
+      "k4_hits": 0,
+      "returning_k4_hits": 0,
+      "returning_n": 18,
+      "unseen_k4_hits": 0,
+      "unseen_n": 12,
+      "median_peak_score": 0.18780063092708588
+    },
+    {
+      "activity": "walk_to_stand",
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_hits": 3,
+      "k4_hits": 1,
+      "returning_k4_hits": 0,
+      "returning_n": 18,
+      "unseen_k4_hits": 1,
+      "unseen_n": 12,
+      "median_peak_score": 0.31362488865852356
+    }
+  ],
+  "fall_directions": [
+    {
+      "direction": "back",
+      "n": 25,
+      "k1_tp": 24,
+      "k4_tp": 24,
+      "k1_recall": 0.96,
+      "k4_recall": 0.96
+    },
+    {
+      "direction": "front",
+      "n": 50,
+      "k1_tp": 48,
+      "k4_tp": 47,
+      "k1_recall": 0.96,
+      "k4_recall": 0.94
+    },
+    {
+      "direction": "side",
+      "n": 45,
+      "k1_tp": 40,
+      "k4_tp": 38,
+      "k1_recall": 0.8888888888888888,
+      "k4_recall": 0.8444444444444444
+    }
+  ],
+  "debounce_sweep": [
+    {
+      "k": 1,
+      "tp": 112,
+      "fn": 8,
+      "fp": 11,
+      "tn": 169,
+      "recall": 0.9333333333333333,
+      "fpr": 0.06111111111111111,
+      "precision": 0.9105691056910569,
+      "f1": 0.9218106995884775,
+      "accuracy": 0.9366666666666666
+    },
+    {
+      "k": 2,
+      "tp": 111,
+      "fn": 9,
+      "fp": 5,
+      "tn": 175,
+      "recall": 0.925,
+      "fpr": 0.027777777777777776,
+      "precision": 0.9568965517241379,
+      "f1": 0.9406779661016949,
+      "accuracy": 0.9533333333333334
+    },
+    {
+      "k": 3,
+      "tp": 110,
+      "fn": 10,
+      "fp": 4,
+      "tn": 176,
+      "recall": 0.9166666666666666,
+      "fpr": 0.022222222222222223,
+      "precision": 0.9649122807017544,
+      "f1": 0.9401709401709402,
+      "accuracy": 0.9533333333333334
+    },
+    {
+      "k": 4,
+      "tp": 109,
+      "fn": 11,
+      "fp": 4,
+      "tn": 176,
+      "recall": 0.9083333333333333,
+      "fpr": 0.022222222222222223,
+      "precision": 0.9646017699115044,
+      "f1": 0.9356223175965666,
+      "accuracy": 0.95
+    },
+    {
+      "k": 5,
+      "tp": 107,
+      "fn": 13,
+      "fp": 2,
+      "tn": 178,
+      "recall": 0.8916666666666667,
+      "fpr": 0.011111111111111112,
+      "precision": 0.981651376146789,
+      "f1": 0.9344978165938865,
+      "accuracy": 0.95
+    },
+    {
+      "k": 6,
+      "tp": 103,
+      "fn": 17,
+      "fp": 1,
+      "tn": 179,
+      "recall": 0.8583333333333333,
+      "fpr": 0.005555555555555556,
+      "precision": 0.9903846153846154,
+      "f1": 0.9196428571428571,
+      "accuracy": 0.94
+    }
+  ],
+  "fixed_threshold_05_k1": {
+    "threshold": 0.5,
+    "tp": 118,
+    "fn": 2,
+    "fp": 33,
+    "tn": 147,
+    "recall": 0.9833333333333333,
+    "fpr": 0.18333333333333332,
+    "precision": 0.7814569536423841
+  },
+  "telemetry_summary": {
+    "front_end_median_range_ms": [
+      4.462149999999999,
+      5.0034
+    ],
+    "onnx_inference_median_range_ms": [
+      1.1961,
+      1.2391
+    ],
+    "pub_age_median_range_ms": [
+      1212.527375,
+      1216.431571
+    ],
+    "total_stream_windows": 85328,
+    "total_stream_scored": 70116
+  }
+}

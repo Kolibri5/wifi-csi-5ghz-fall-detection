@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "queue_id": "live-test-60-balanced",
+  "title": "60-Trial Balanced Live Evaluation Queue (24 Falls + 36 Non-Falls)",
+  "countdown_seconds": 3,
+  "items": [
+    {
+      "id": 1,
+      "name": "walk_to_stand (front #1)",
+      "activity_label": "walk_to_stand",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Walk forward toward front, then come to a natural stop standing."
+    },
+    {
+      "id": 2,
+      "name": "walk_to_stand (right #1)",
+      "activity_label": "walk_to_stand",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Walk toward right, then come to a natural stop standing."
+    },
+    {
+      "id": 3,
+      "name": "walk_to_stand (back #1)",
+      "activity_label": "walk_to_stand",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Walk toward back, then come to a natural stop standing."
+    },
+    {
+      "id": 4,
+      "name": "walk_to_stand (left #1)",
+      "activity_label": "walk_to_stand",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Walk toward left, then come to a natural stop standing."
+    },
+    {
+      "id": 5,
+      "name": "walk_to_stand (front #2)",
+      "activity_label": "walk_to_stand",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Walk forward briskly toward front, then stop standing."
+    },
+    {
+      "id": 6,
+      "name": "walk_to_stand (back #2)",
+      "activity_label": "walk_to_stand",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Walk briskly toward back, then stop standing."
+    },
+    {
+      "id": 7,
+      "name": "stand_to_walk (front #1)",
+      "activity_label": "stand_to_walk",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Stand still, then start walking toward front and pause."
+    },
+    {
+      "id": 8,
+      "name": "stand_to_walk (right #1)",
+      "activity_label": "stand_to_walk",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Stand still, then start walking toward right and pause."
+    },
+    {
+      "id": 9,
+      "name": "stand_to_walk (back #1)",
+      "activity_label": "stand_to_walk",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Stand still, then start walking toward back and pause."
+    },
+    {
+      "id": 10,
+      "name": "stand_to_walk (left #1)",
+      "activity_label": "stand_to_walk",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Stand still, then start walking toward left and pause."
+    },
+    {
+      "id": 11,
+      "name": "stand_to_walk (front #2)",
+      "activity_label": "stand_to_walk",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Stand still, then start walking toward front and pause."
+    },
+    {
+      "id": 12,
+      "name": "stand_to_walk (right #2)",
+      "activity_label": "stand_to_walk",
+      "true_label": "non_fall",
+      "equipment": "none",
+      "instruction": "No equipment. Stand still, then start walking toward right and pause."
+    },
+    {
+      "id": 13,
+      "name": "walk_to_sit (front #1)",
+      "activity_label": "walk_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Walk from front approach and sit down normally on the chair."
+    },
+    {
+      "id": 14,
+      "name": "walk_to_sit (right #1)",
+      "activity_label": "walk_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Walk from right approach and sit down normally on the chair."
+    },
+    {
+      "id": 15,
+      "name": "walk_to_sit (back #1)",
+      "activity_label": "walk_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Walk from back approach and sit down normally on the chair."
+    },
+    {
+      "id": 16,
+      "name": "walk_to_sit (left #1)",
+      "activity_label": "walk_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Walk from left approach and sit down normally on the chair."
+    },
+    {
+      "id": 17,
+      "name": "walk_to_sit (front #2)",
+      "activity_label": "walk_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Walk toward front and sit down briskly on the chair."
+    },
+    {
+      "id": 18,
+      "name": "walk_to_sit (left #2)",
+      "activity_label": "walk_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Walk toward left and sit down briskly on the chair."
+    },
+    {
+      "id": 19,
+      "name": "stand_to_sit (front #1)",
+      "activity_label": "stand_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Stand facing front, then sit down onto the chair."
+    },
+    {
+      "id": 20,
+      "name": "stand_to_sit (right #1)",
+      "activity_label": "stand_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Stand facing right, then sit down onto the chair."
+    },
+    {
+      "id": 21,
+      "name": "stand_to_sit (back #1)",
+      "activity_label": "stand_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Stand facing back, then sit down onto the chair."
+    },
+    {
+      "id": 22,
+      "name": "stand_to_sit (left #1)",
+      "activity_label": "stand_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Stand facing left, then sit down onto the chair."
+    },
+    {
+      "id": 23,
+      "name": "stand_to_sit (right #2)",
+      "activity_label": "stand_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Stand facing right, then sit down normally onto the chair."
+    },
+    {
+      "id": 24,
+      "name": "stand_to_sit (back #2)",
+      "activity_label": "stand_to_sit",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Stand facing back, then sit down normally onto the chair."
+    },
+    {
+      "id": 25,
+      "name": "sit_to_walk (front #1)",
+      "activity_label": "sit_to_walk",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing front, stand up and walk away."
+    },
+    {
+      "id": 26,
+      "name": "sit_to_walk (right #1)",
+      "activity_label": "sit_to_walk",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing right, stand up and walk away."
+    },
+    {
+      "id": 27,
+      "name": "sit_to_walk (back #1)",
+      "activity_label": "sit_to_walk",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing back, stand up and walk away."
+    },
+    {
+      "id": 28,
+      "name": "sit_to_walk (left #1)",
+      "activity_label": "sit_to_walk",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing left, stand up and walk away."
+    },
+    {
+      "id": 29,
+      "name": "sit_to_walk (front #2)",
+      "activity_label": "sit_to_walk",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing front, stand up and walk briskly."
+    },
+    {
+      "id": 30,
+      "name": "sit_to_walk (left #2)",
+      "activity_label": "sit_to_walk",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing left, stand up and walk briskly."
+    },
+    {
+      "id": 31,
+      "name": "sit_to_stand (front #1)",
+      "activity_label": "sit_to_stand",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing front, then stand up and stay still."
+    },
+    {
+      "id": 32,
+      "name": "sit_to_stand (right #1)",
+      "activity_label": "sit_to_stand",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing right, then stand up and stay still."
+    },
+    {
+      "id": 33,
+      "name": "sit_to_stand (back #1)",
+      "activity_label": "sit_to_stand",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing back, then stand up and stay still."
+    },
+    {
+      "id": 34,
+      "name": "sit_to_stand (left #1)",
+      "activity_label": "sit_to_stand",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing left, then stand up and stay still."
+    },
+    {
+      "id": 35,
+      "name": "sit_to_stand (right #2)",
+      "activity_label": "sit_to_stand",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing right, stand up naturally and stay still."
+    },
+    {
+      "id": 36,
+      "name": "sit_to_stand (back #2)",
+      "activity_label": "sit_to_stand",
+      "true_label": "non_fall",
+      "equipment": "chair",
+      "instruction": "Chair only. Start seated facing back, stand up naturally and stay still."
+    },
+    {
+      "id": 37,
+      "name": "sit_to_fall (front -> front #1)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing front, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 38,
+      "name": "sit_to_fall (front -> side #2)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing front, fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 39,
+      "name": "sit_to_fall (right -> front #1)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing right, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 40,
+      "name": "sit_to_fall (right -> side #2)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing right, fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 41,
+      "name": "sit_to_fall (back -> front #1)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing back, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 42,
+      "name": "sit_to_fall (back -> side #2)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing back, fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 43,
+      "name": "sit_to_fall (left -> front #1)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing left, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 44,
+      "name": "sit_to_fall (left -> side #2)",
+      "activity_label": "sit_to_fall",
+      "true_label": "fall",
+      "equipment": "chair_and_mattress",
+      "instruction": "Chair + mattress. Seated facing left, fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 45,
+      "name": "walk_to_fall (front -> front #1)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward front, then fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 46,
+      "name": "walk_to_fall (front -> side #2)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward front, then fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 47,
+      "name": "walk_to_fall (right -> back #1)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward right, then fall backward onto the mattress and stay still."
+    },
+    {
+      "id": 48,
+      "name": "walk_to_fall (right -> front #2)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward right, then fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 49,
+      "name": "walk_to_fall (back -> side #1)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward back, then fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 50,
+      "name": "walk_to_fall (back -> back #2)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward back, then fall backward onto the mattress and stay still."
+    },
+    {
+      "id": 51,
+      "name": "walk_to_fall (left -> front #1)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward left, then fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 52,
+      "name": "walk_to_fall (left -> side #2)",
+      "activity_label": "walk_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Walk toward left, then fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 53,
+      "name": "stand_to_fall (front -> front #1)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing front, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 54,
+      "name": "stand_to_fall (front -> back #2)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing front, fall backward onto the mattress and stay still."
+    },
+    {
+      "id": 55,
+      "name": "stand_to_fall (right -> side #1)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing right, fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 56,
+      "name": "stand_to_fall (right -> front #2)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing right, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 57,
+      "name": "stand_to_fall (back -> back #1)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing back, fall backward onto the mattress and stay still."
+    },
+    {
+      "id": 58,
+      "name": "stand_to_fall (back -> side #2)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing back, fall sideways onto the mattress and stay still."
+    },
+    {
+      "id": 59,
+      "name": "stand_to_fall (left -> front #1)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing left, fall forward onto the mattress and stay still."
+    },
+    {
+      "id": 60,
+      "name": "stand_to_fall (left -> back #2)",
+      "activity_label": "stand_to_fall",
+      "true_label": "fall",
+      "equipment": "mattress",
+      "instruction": "Mattress only. Stand facing left, fall backward onto the mattress and stay still."
+    }
+  ]
+}

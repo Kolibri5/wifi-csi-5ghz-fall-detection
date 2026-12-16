@@ -1,0 +1,11 @@
+[package]
+name = "radio-signal"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+rayon = "1.11"

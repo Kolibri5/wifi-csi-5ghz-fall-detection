@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "connection": {
+    "transmitter_link": "espnow_uart",
+    "gateway_port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_10:BD:A3:9E:CD:68-if00",
+    "transmitter_port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_44:BD:8D:D0:B6:80-if00",
+    "companion_port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_10:BD:A3:9C:EE:94-if00"
+  },
+  "inventory": {
+    "schema_version": 2,
+    "transmitter": {
+      "id": "tx-1",
+      "role": "transmitter",
+      "target": "esp32c5",
+      "mac": "1a:00:00:00:00:00",
+      "placement": "configured during experiment setup"
+    },
+    "receivers": [
+      {
+        "id": "rx-1",
+        "role": "receiver",
+        "target": "esp32c5",
+        "mac": "44:bd:8d:d0:b1:4c",
+        "placement": "receiver position 1"
+      },
+      {
+        "id": "rx-2",
+        "role": "receiver",
+        "target": "esp32c5",
+        "mac": "44:bd:8d:d0:b3:50",
+        "placement": "receiver position 2"
+      },
+      {
+        "id": "rx-3",
+        "role": "receiver",
+        "target": "esp32c5",
+        "mac": "44:bd:8d:d0:be:9c",
+        "placement": "receiver position 2"
+      },
+      {
+        "id": "rx-4",
+        "role": "receiver",
+        "target": "esp32c5",
+        "mac": "44:bd:8d:d0:b6:6c",
+        "placement": "receiver position 2"
+      }
+    ],
+    "gateway": {
+      "id": "gateway-1",
+      "role": "gateway",
+      "target": "esp32c6",
+      "mac": "10:bd:a3:9e:cd:68",
+      "placement": "verified XIAO C6 USB gateway"
+    }
+  },
+  "sensing": {
+    "schema_version": 2,
+    "profile_id": "indonesia-5g-ch44-120hz",
+    "country_code": "ID",
+    "band": "5ghz",
+    "channel": 44,
+    "bandwidth_mhz": 20,
+    "nominal_rate_hz": 120
+  },
+  "transport": {
+    "schema_version": 7,
+    "channel": 1,
+    "phy": "ht20_mcs3_lgi",
+    "slot_ms": 125,
+    "start_guard_ms": 5,
+    "return_reserve_ms": 10,
+    "queue_capacity": 96,
+    "maximum_age_ms": 750,
+    "outstanding_batches": 4,
+    "ack_timeout_ms": 150,
+    "maximum_retries": 0,
+    "records_per_slot": 64,
+    "bin_hz": 50,
+    "delivery_grace_ms": 900,
+    "drain_ms": 1000,
+    "application_acknowledgements": false,
+    "measure_send_completions": true
+  }
+}

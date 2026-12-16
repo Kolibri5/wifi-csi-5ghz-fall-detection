@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+dist/
+build/
+
+# Rust / PyO3 compiled artifacts
+src/native/radio_core/target/
+*.so
+*.pyd
+*.dll
+*.dylib
+
+# ESP-IDF firmware build outputs
+firmware/**/build/
+firmware/**/managed_components/
+firmware/**/sdkconfig
+firmware/**/sdkconfig.old
+*.bin
+*.elf
+*.map
+
+# Datasets & large binary checkpoints (not tracked in public code release)
+data/
+*.npy
+*.parquet
+*.pt
+*.pth
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

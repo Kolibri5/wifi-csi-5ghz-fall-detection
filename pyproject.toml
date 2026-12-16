@@ -1,0 +1,115 @@
+[build-system]
+requires = ["setuptools>=68", "setuptools-rust>=1.11"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radio-fall-detection"
+version = "0.1.0"
+description = "Radio fall detector with scheduled ESP-NOW CSI collection and operator labeling"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+analysis = [
+    "pandas>=2.0",
+    "zstandard>=0.23",
+    "polars>=1.0",
+    "matplotlib>=3.8",
+    "pyarrow>=18",
+    "scikit-learn>=1.5",
+    "ipykernel>=6,<8",
+    "nbconvert>=7,<8",
+    "pywavelets>=1.8",
+    "threadpoolctl>=3.1",
+    "plotly>=6",
+]
+radio = [
+    "pandas>=2.0",
+    "pyarrow>=18",
+    "pyserial>=3.5",
+    "PySide6>=6.6",
+    "pyqtgraph>=0.13",
+]
+train = [
+    "torch==2.14.1",
+    "torchvision==0.29.1",
+    "onnx>=1.17",
+    "onnxruntime>=1.20",
+    "onnxscript>=0.5",
+]
+detect = [
+    "onnxruntime==1.31.1",
+    "onnxruntime-ep-webgpu==0.5.0; sys_platform == 'linux'",
+]
+cuda = [
+    "torch==2.14.1; sys_platform == 'linux' or sys_platform == 'win32'",
+    "torchvision==0.29.1; sys_platform == 'linux' or sys_platform == 'win32'",
+    "onnx>=1.17",
+    "onnxruntime>=1.20",
+    "onnxscript>=0.5",
+]
+[project.scripts]
+csi-live = "fall_detection.apps.live.app:main"
+csi-sessions = "fall_detection.apps.sessions.app:main"
+csi-radio = "fall_detection.radio.cli:main"
+
+[dependency-groups]
+dev = [
+    "dvc>=3.67.1",
+    "dvc-ssh>=4.3.0",
+    "hypothesis>=6.100",
+    "pytest>=8.0",
+    "ruff>=0.17.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv]
+conflicts = [[{ extra = "train" }, { extra = "cuda" }]]
+cache-keys = [
+    { file = "pyproject.toml" },
+    { file = "setup.py" },
+    { file = "setup.cfg" },
+    { dir = "src" },
+    { file = "MANIFEST.in" },
+    { file = "src/native/radio_core/Cargo.toml" },
+    { file = "src/native/radio_core/Cargo.lock" },
+    { file = "src/native/radio_core/src/*.rs" },
+    { file = "src/native/radio_core/src/**/*.rs" },
+    { file = "src/native/radio_core/crates/**/*.rs" },
+    { file = "src/native/radio_core/crates/**/Cargo.toml" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu130", extra = "cuda" },
+    { index = "pytorch-cpu", extra = "train" },
+]
+torchvision = [
+    { index = "pytorch-cu130", extra = "cuda" },
+    { index = "pytorch-cpu", extra = "train" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["fall_detection*"]
+
+[[tool.setuptools-rust.ext-modules]]
+target = "fall_detection._radio_native"
+path = "src/native/radio_core/Cargo.toml"
+binding = "PyO3"
+debug = false
