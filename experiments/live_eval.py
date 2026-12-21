@@ -23,13 +23,16 @@ import numpy as np
 import pyqtgraph as pg
 from PySide6 import QtCore, QtGui, QtWidgets
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / "src") not in sys.path:
-    sys.path.insert(0, str(ROOT / "src"))
+    sys.path.append(str(ROOT / "src"))
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from experiments.camera_stream import LiveCameraRecorder
+try:
+    from experiments.camera_stream import LiveCameraRecorder
+except ImportError:
+    LiveCameraRecorder = None
 from experiments.eval_engine import (
     FreeRoamTracker,
     PredictionLog,
@@ -52,8 +55,8 @@ from fall_detection.apps.live.detection import (
 from fall_detection.apps.live.window import LiveWindow
 from fall_detection.radio.live import LiveRadio
 
-DEFAULT_BUNDLE = ROOT / "artifacts/summaries/live_bundle_m4"
-DEFAULT_QUEUE = ROOT / "experiments/thesis_release/queues/live_test_60.json"
+DEFAULT_BUNDLE = ROOT / "artifacts/live_bundle_attention_gru"
+DEFAULT_QUEUE = ROOT / "experiments/queues/live_test_60.json"
 
 _ALERT_IDLE_STYLE = (
     "background: #14532d; color: #dcfce7; border: 1px solid #22c55e; "
@@ -1974,6 +1977,8 @@ def main(argv: list[str] | None = None) -> int:
         print(exc, file=sys.stderr)
         return 2
 
+    if args.camera and LiveCameraRecorder is None:
+        cli.error("Optional camera helper is excluded from the public privacy-preserving archive.")
     recorder = LiveCameraRecorder(args.camera) if args.camera else None
     window = EvalLiveWindow(
         args,

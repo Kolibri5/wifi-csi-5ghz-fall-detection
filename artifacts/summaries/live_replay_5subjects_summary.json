@@ -1,0 +1,1117 @@
+{
+  "model": "LightweightAttentionGRU (Kang, Kim & Toh, 2025)",
+  "total_trials": 300,
+  "uncalibrated_05_k1": {
+    "tp": 118,
+    "fn": 2,
+    "fp": 74,
+    "tn": 106,
+    "recall": 0.9833333333333333,
+    "fpr": 0.4111111111111111,
+    "precision": 0.6145833333333334
+  },
+  "cohorts": {
+    "returning": {
+      "k1": {
+        "n": 180,
+        "tp": 66,
+        "fn": 6,
+        "fp": 7,
+        "tn": 101,
+        "recall": 0.9166666666666666,
+        "recall_ci95": [
+          0.8298764477932348,
+          0.9612475750430503
+        ],
+        "fpr": 0.06481481481481481,
+        "fpr_ci95": [
+          0.03174819052494758,
+          0.1277763633285372
+        ],
+        "precision": 0.9041095890410958,
+        "f1": 0.9103448275862068,
+        "accuracy": 0.9277777777777778,
+        "roc_auc": 0.966820987654321,
+        "median_delay_s": 3.519766701,
+        "p90_delay_s": 5.32997925
+      },
+      "k4": {
+        "n": 180,
+        "tp": 56,
+        "fn": 16,
+        "fp": 2,
+        "tn": 106,
+        "recall": 0.7777777777777778,
+        "recall_ci95": [
+          0.6690904506199482,
+          0.858325564604242
+        ],
+        "fpr": 0.018518518518518517,
+        "fpr_ci95": [
+          0.0050932243447687105,
+          0.06501904800376768
+        ],
+        "precision": 0.9655172413793104,
+        "f1": 0.8615384615384615,
+        "accuracy": 0.9,
+        "roc_auc": 0.966820987654321,
+        "median_delay_s": 4.2413325865000004,
+        "p90_delay_s": 5.777217229
+      }
+    },
+    "unseen": {
+      "k1": {
+        "n": 120,
+        "tp": 42,
+        "fn": 6,
+        "fp": 14,
+        "tn": 58,
+        "recall": 0.875,
+        "recall_ci95": [
+          0.7529954171361317,
+          0.9414294856142802
+        ],
+        "fpr": 0.19444444444444445,
+        "fpr_ci95": [
+          0.1195147937945056,
+          0.3003275894588853
+        ],
+        "precision": 0.75,
+        "f1": 0.8076923076923077,
+        "accuracy": 0.8333333333333334,
+        "roc_auc": 0.9262152777777778,
+        "median_delay_s": 3.298143529,
+        "p90_delay_s": 4.888481109
+      },
+      "k4": {
+        "n": 120,
+        "tp": 35,
+        "fn": 13,
+        "fp": 7,
+        "tn": 65,
+        "recall": 0.7291666666666666,
+        "recall_ci95": [
+          0.5900303501775939,
+          0.8343404237254355
+        ],
+        "fpr": 0.09722222222222222,
+        "fpr_ci95": [
+          0.047896319973655774,
+          0.1873504579512686
+        ],
+        "precision": 0.8333333333333334,
+        "f1": 0.7777777777777777,
+        "accuracy": 0.8333333333333334,
+        "roc_auc": 0.9262152777777778,
+        "median_delay_s": 3.72829975,
+        "p90_delay_s": 4.825653231
+      }
+    },
+    "overall": {
+      "k1": {
+        "n": 300,
+        "tp": 108,
+        "fn": 12,
+        "fp": 21,
+        "tn": 159,
+        "recall": 0.9,
+        "recall_ci95": [
+          0.833318258891048,
+          0.9418664079739892
+        ],
+        "fpr": 0.11666666666666667,
+        "fpr_ci95": [
+          0.07758567104495454,
+          0.1717675440282821
+        ],
+        "precision": 0.8372093023255814,
+        "f1": 0.8674698795180723,
+        "accuracy": 0.89,
+        "roc_auc": 0.9475925925925925,
+        "median_delay_s": 3.351898075,
+        "p90_delay_s": 5.346630211
+      },
+      "k4": {
+        "n": 300,
+        "tp": 91,
+        "fn": 29,
+        "fp": 9,
+        "tn": 171,
+        "recall": 0.7583333333333333,
+        "recall_ci95": [
+          0.674498509525689,
+          0.8261415878246474
+        ],
+        "fpr": 0.05,
+        "fpr_ci95": [
+          0.026525138483007187,
+          0.09228080964644456
+        ],
+        "precision": 0.91,
+        "f1": 0.8272727272727273,
+        "accuracy": 0.8733333333333333,
+        "roc_auc": 0.9475925925925925,
+        "median_delay_s": 4.049622608,
+        "p90_delay_s": 5.76683775
+      }
+    }
+  },
+  "macro_k4": {
+    "recall": {
+      "mean": 0.7583333333333333,
+      "sd": 0.08079466429027217
+    },
+    "fpr": {
+      "mean": 0.05,
+      "sd": 0.06186404847588913
+    },
+    "precision": {
+      "mean": 0.9180130718954249,
+      "sd": 0.0892150264525865
+    },
+    "f1": {
+      "mean": 0.826991406886067,
+      "sd": 0.06866733537347985
+    },
+    "accuracy": {
+      "mean": 0.8733333333333333,
+      "sd": 0.05120763831912403
+    },
+    "roc_auc": {
+      "mean": 0.9474537037037036,
+      "sd": 0.04921146037913793
+    }
+  },
+  "per_subject": [
+    {
+      "subject_code": "Subjek A",
+      "group": "returning",
+      "calibrated": true,
+      "tau": 0.9690441191196442,
+      "calibration_movements": [
+        {
+          "prompt": "stand to walk",
+          "generation": 2,
+          "score": 0.985489547252655,
+          "scored_windows": 40
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 2,
+          "score": 0.9706874489784241,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 2,
+          "score": 0.08779805898666382,
+          "scored_windows": 35
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 2,
+          "score": 0.6651626229286194,
+          "scored_windows": 36
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 2,
+          "score": 0.9628686308860779,
+          "scored_windows": 42
+        },
+        {
+          "prompt": "walk to stand",
+          "generation": 2,
+          "score": 0.9674007892608643,
+          "scored_windows": 42
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 2,
+          "score": 0.04115829989314079,
+          "scored_windows": 24
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 2,
+          "score": 0.6174593567848206,
+          "scored_windows": 42
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 2,
+          "score": 0.3895544409751892,
+          "scored_windows": 43
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 2,
+          "score": 0.012821774929761887,
+          "scored_windows": 21
+        }
+      ],
+      "stream_published": 3708,
+      "stream_scored": 3627,
+      "stream_coverage_rate": 0.9781553398058253,
+      "stream_stale": 0,
+      "k1": {
+        "n": 60,
+        "tp": 22,
+        "fn": 2,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.9166666666666666,
+        "recall_ci95": [
+          0.741511978067893,
+          0.9768411847029567
+        ],
+        "fpr": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.09641862859446367
+        ],
+        "precision": 1.0,
+        "f1": 0.9565217391304348,
+        "accuracy": 0.9666666666666667,
+        "roc_auc": 1.0,
+        "median_delay_s": 3.1259469615,
+        "p90_delay_s": 4.829566293
+      },
+      "k4": {
+        "n": 60,
+        "tp": 19,
+        "fn": 5,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.7916666666666666,
+        "recall_ci95": [
+          0.5952954674681133,
+          0.9075517464714814
+        ],
+        "fpr": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.09641862859446367
+        ],
+        "precision": 1.0,
+        "f1": 0.8837209302325582,
+        "accuracy": 0.9166666666666666,
+        "roc_auc": 1.0,
+        "median_delay_s": 3.581492304,
+        "p90_delay_s": 5.296415619
+      },
+      "fe_median_ms": 5.4588,
+      "inf_median_ms": 0.616,
+      "age_median_ms": 1296.054816
+    },
+    {
+      "subject_code": "Subjek B",
+      "group": "returning",
+      "calibrated": true,
+      "tau": 0.9379781186580658,
+      "calibration_movements": [
+        {
+          "prompt": "stand to walk",
+          "generation": 1,
+          "score": 0.01957523077726364,
+          "scored_windows": 24
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 1,
+          "score": 0.364462286233902,
+          "scored_windows": 19
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 1,
+          "score": 0.12681421637535095,
+          "scored_windows": 20
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 1,
+          "score": 0.17125605046749115,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 1,
+          "score": 0.9419532418251038,
+          "scored_windows": 34
+        },
+        {
+          "prompt": "walk to stand",
+          "generation": 1,
+          "score": 0.9801115393638611,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 1,
+          "score": 0.19643963873386383,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 1,
+          "score": 0.9340029954910278,
+          "scored_windows": 26
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 1,
+          "score": 0.20623980462551117,
+          "scored_windows": 2
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 1,
+          "score": 0.8792635798454285,
+          "scored_windows": 48
+        }
+      ],
+      "stream_published": 4031,
+      "stream_scored": 3029,
+      "stream_coverage_rate": 0.7514264450508559,
+      "stream_stale": 0,
+      "k1": {
+        "n": 60,
+        "tp": 20,
+        "fn": 4,
+        "fp": 7,
+        "tn": 29,
+        "recall": 0.8333333333333334,
+        "recall_ci95": [
+          0.6414692935030095,
+          0.9332132367136705
+        ],
+        "fpr": 0.19444444444444445,
+        "fpr_ci95": [
+          0.09753095418928728,
+          0.3502804299517739
+        ],
+        "precision": 0.7407407407407407,
+        "f1": 0.7843137254901961,
+        "accuracy": 0.8166666666666667,
+        "roc_auc": 0.8854166666666666,
+        "median_delay_s": 3.8166357189999998,
+        "p90_delay_s": 7.538950837
+      },
+      "k4": {
+        "n": 60,
+        "tp": 16,
+        "fn": 8,
+        "fp": 2,
+        "tn": 34,
+        "recall": 0.6666666666666666,
+        "recall_ci95": [
+          0.4670631683813174,
+          0.8202780967270225
+        ],
+        "fpr": 0.05555555555555555,
+        "fpr_ci95": [
+          0.015369986664161853,
+          0.18144657208647252
+        ],
+        "precision": 0.8888888888888888,
+        "f1": 0.761904761904762,
+        "accuracy": 0.8333333333333334,
+        "roc_auc": 0.8854166666666666,
+        "median_delay_s": 4.91939742,
+        "p90_delay_s": 6.123582456
+      },
+      "fe_median_ms": 5.5778,
+      "inf_median_ms": 0.6057,
+      "age_median_ms": 1305.711585
+    },
+    {
+      "subject_code": "Subjek C",
+      "group": "returning",
+      "calibrated": true,
+      "tau": 0.9141579270362854,
+      "calibration_movements": [
+        {
+          "prompt": "stand to walk",
+          "generation": 2,
+          "score": 0.9867483377456665,
+          "scored_windows": 49
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 2,
+          "score": 0.03956538811326027,
+          "scored_windows": 8
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 2,
+          "score": 0.5232709050178528,
+          "scored_windows": 49
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 2,
+          "score": 0.037509121000766754,
+          "scored_windows": 19
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 3,
+          "score": 0.02325320616364479,
+          "scored_windows": 8
+        },
+        {
+          "prompt": "walk to stand",
+          "generation": 3,
+          "score": 0.8415675163269043,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 3,
+          "score": 0.994376540184021,
+          "scored_windows": 46
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 3,
+          "score": 0.689484179019928,
+          "scored_windows": 32
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 3,
+          "score": 0.41670048236846924,
+          "scored_windows": 49
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 3,
+          "score": 0.27579477429389954,
+          "scored_windows": 47
+        }
+      ],
+      "stream_published": 3108,
+      "stream_scored": 2774,
+      "stream_coverage_rate": 0.8925353925353925,
+      "stream_stale": 0,
+      "k1": {
+        "n": 60,
+        "tp": 24,
+        "fn": 0,
+        "fp": 0,
+        "tn": 36,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.8620237953250198,
+          1.0
+        ],
+        "fpr": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.09641862859446367
+        ],
+        "precision": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "median_delay_s": 3.2174407130000002,
+        "p90_delay_s": 4.47017025
+      },
+      "k4": {
+        "n": 60,
+        "tp": 21,
+        "fn": 3,
+        "fp": 0,
+        "tn": 36,
+        "recall": 0.875,
+        "recall_ci95": [
+          0.6899611872949993,
+          0.9565566591987655
+        ],
+        "fpr": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.09641862859446367
+        ],
+        "precision": 1.0,
+        "f1": 0.9333333333333333,
+        "accuracy": 0.95,
+        "roc_auc": 1.0,
+        "median_delay_s": 3.881173333,
+        "p90_delay_s": 5.067111764
+      },
+      "fe_median_ms": 6.1504495,
+      "inf_median_ms": 0.6003000000000001,
+      "age_median_ms": 1307.6406295000002
+    },
+    {
+      "subject_code": "Subjek E",
+      "group": "unseen",
+      "calibrated": true,
+      "tau": 0.9264410436153412,
+      "calibration_movements": [
+        {
+          "prompt": "stand to walk",
+          "generation": 1,
+          "score": 0.7667067050933838,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 1,
+          "score": 0.8650557398796082,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 1,
+          "score": 0.04255267605185509,
+          "scored_windows": 47
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 1,
+          "score": 0.03592679277062416,
+          "scored_windows": 37
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 1,
+          "score": 0.9002622961997986,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "walk to stand",
+          "generation": 1,
+          "score": 0.9819424748420715,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 1,
+          "score": 0.35547828674316406,
+          "scored_windows": 38
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 1,
+          "score": 0.8837661147117615,
+          "scored_windows": 44
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 1,
+          "score": 0.9526197910308838,
+          "scored_windows": 48
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 1,
+          "score": 0.25531286001205444,
+          "scored_windows": 35
+        }
+      ],
+      "stream_published": 3400,
+      "stream_scored": 3340,
+      "stream_coverage_rate": 0.9823529411764705,
+      "stream_stale": 1,
+      "k1": {
+        "n": 60,
+        "tp": 21,
+        "fn": 3,
+        "fp": 11,
+        "tn": 25,
+        "recall": 0.875,
+        "recall_ci95": [
+          0.6899611872949993,
+          0.9565566591987655
+        ],
+        "fpr": 0.3055555555555556,
+        "fpr_ci95": [
+          0.1800445159482992,
+          0.4685627285051034
+        ],
+        "precision": 0.65625,
+        "f1": 0.75,
+        "accuracy": 0.7666666666666667,
+        "roc_auc": 0.8958333333333334,
+        "median_delay_s": 2.772707439,
+        "p90_delay_s": 4.553331956
+      },
+      "k4": {
+        "n": 60,
+        "tp": 19,
+        "fn": 5,
+        "fp": 6,
+        "tn": 30,
+        "recall": 0.7916666666666666,
+        "recall_ci95": [
+          0.5952954674681133,
+          0.9075517464714814
+        ],
+        "fpr": 0.16666666666666666,
+        "fpr_ci95": [
+          0.07870447595018114,
+          0.31890794311279463
+        ],
+        "precision": 0.76,
+        "f1": 0.7755102040816326,
+        "accuracy": 0.8166666666666667,
+        "roc_auc": 0.8958333333333334,
+        "median_delay_s": 3.3330359,
+        "p90_delay_s": 4.540818133
+      },
+      "fe_median_ms": 5.6318505000000005,
+      "inf_median_ms": 0.61085,
+      "age_median_ms": 1293.3396205
+    },
+    {
+      "subject_code": "Subjek F",
+      "group": "unseen",
+      "calibrated": true,
+      "tau": 0.9843806028366089,
+      "calibration_movements": [
+        {
+          "prompt": "stand to walk",
+          "generation": 1,
+          "score": 0.9808413982391357,
+          "scored_windows": 47
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 1,
+          "score": 0.987919807434082,
+          "scored_windows": 47
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 1,
+          "score": 0.030556747689843178,
+          "scored_windows": 34
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 1,
+          "score": 0.38499313592910767,
+          "scored_windows": 37
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 1,
+          "score": 0.9548420310020447,
+          "scored_windows": 42
+        },
+        {
+          "prompt": "walk to stand",
+          "generation": 1,
+          "score": 0.6485538482666016,
+          "scored_windows": 38
+        },
+        {
+          "prompt": "stand to sit",
+          "generation": 1,
+          "score": 0.034554917365312576,
+          "scored_windows": 37
+        },
+        {
+          "prompt": "sit to walk",
+          "generation": 1,
+          "score": 0.9899919629096985,
+          "scored_windows": 41
+        },
+        {
+          "prompt": "walk to sit",
+          "generation": 1,
+          "score": 0.956848680973053,
+          "scored_windows": 46
+        },
+        {
+          "prompt": "sit to stand",
+          "generation": 1,
+          "score": 0.1898052841424942,
+          "scored_windows": 34
+        }
+      ],
+      "stream_published": 3110,
+      "stream_scored": 3084,
+      "stream_coverage_rate": 0.9916398713826367,
+      "stream_stale": 0,
+      "k1": {
+        "n": 60,
+        "tp": 21,
+        "fn": 3,
+        "fp": 3,
+        "tn": 33,
+        "recall": 0.875,
+        "recall_ci95": [
+          0.6899611872949993,
+          0.9565566591987655
+        ],
+        "fpr": 0.08333333333333333,
+        "fpr_ci95": [
+          0.02874861133599338,
+          0.2182669124927263
+        ],
+        "precision": 0.875,
+        "f1": 0.875,
+        "accuracy": 0.9,
+        "roc_auc": 0.9560185185185185,
+        "median_delay_s": 3.578248383,
+        "p90_delay_s": 5.635424603
+      },
+      "k4": {
+        "n": 60,
+        "tp": 16,
+        "fn": 8,
+        "fp": 1,
+        "tn": 35,
+        "recall": 0.6666666666666666,
+        "recall_ci95": [
+          0.4670631683813174,
+          0.8202780967270225
+        ],
+        "fpr": 0.027777777777777776,
+        "fpr_ci95": [
+          0.0049204071398104565,
+          0.14169718653273855
+        ],
+        "precision": 0.9411764705882353,
+        "f1": 0.7804878048780487,
+        "accuracy": 0.85,
+        "roc_auc": 0.9560185185185185,
+        "median_delay_s": 4.2934172635,
+        "p90_delay_s": 4.847172808
+      },
+      "fe_median_ms": 5.193848,
+      "inf_median_ms": 0.6078005,
+      "age_median_ms": 1286.2175499999998
+    }
+  ],
+  "debounce_sweep": {
+    "k=1": {
+      "n": 300,
+      "tp": 108,
+      "fn": 12,
+      "fp": 21,
+      "tn": 159,
+      "recall": 0.9,
+      "recall_ci95": [
+        0.833318258891048,
+        0.9418664079739892
+      ],
+      "fpr": 0.11666666666666667,
+      "fpr_ci95": [
+        0.07758567104495454,
+        0.1717675440282821
+      ],
+      "precision": 0.8372093023255814,
+      "f1": 0.8674698795180723,
+      "accuracy": 0.89,
+      "roc_auc": 0.9475925925925925,
+      "median_delay_s": 3.351898075,
+      "p90_delay_s": 5.346630211
+    },
+    "k=2": {
+      "n": 300,
+      "tp": 104,
+      "fn": 16,
+      "fp": 18,
+      "tn": 162,
+      "recall": 0.8666666666666667,
+      "recall_ci95": [
+        0.7943520342531573,
+        0.9162339103731271
+      ],
+      "fpr": 0.1,
+      "fpr_ci95": [
+        0.06419425113081786,
+        0.15252214720647259
+      ],
+      "precision": 0.8524590163934426,
+      "f1": 0.8595041322314049,
+      "accuracy": 0.8866666666666667,
+      "roc_auc": 0.9475925925925925,
+      "median_delay_s": 3.5718758714999996,
+      "p90_delay_s": 5.534963437
+    },
+    "k=3": {
+      "n": 300,
+      "tp": 96,
+      "fn": 24,
+      "fp": 10,
+      "tn": 170,
+      "recall": 0.8,
+      "recall_ci95": [
+        0.7196332649371805,
+        0.8617552352115975
+      ],
+      "fpr": 0.05555555555555555,
+      "fpr_ci95": [
+        0.030453273623977817,
+        0.09923161341745598
+      ],
+      "precision": 0.9056603773584906,
+      "f1": 0.8495575221238938,
+      "accuracy": 0.8866666666666667,
+      "roc_auc": 0.9475925925925925,
+      "median_delay_s": 3.812515452,
+      "p90_delay_s": 5.51683775
+    },
+    "k=4": {
+      "n": 300,
+      "tp": 91,
+      "fn": 29,
+      "fp": 9,
+      "tn": 171,
+      "recall": 0.7583333333333333,
+      "recall_ci95": [
+        0.674498509525689,
+        0.8261415878246474
+      ],
+      "fpr": 0.05,
+      "fpr_ci95": [
+        0.026525138483007187,
+        0.09228080964644456
+      ],
+      "precision": 0.91,
+      "f1": 0.8272727272727273,
+      "accuracy": 0.8733333333333333,
+      "roc_auc": 0.9475925925925925,
+      "median_delay_s": 4.049622608,
+      "p90_delay_s": 5.76683775
+    },
+    "k=5": {
+      "n": 300,
+      "tp": 86,
+      "fn": 34,
+      "fp": 6,
+      "tn": 174,
+      "recall": 0.7166666666666667,
+      "recall_ci95": [
+        0.6302979754694596,
+        0.7895937190824355
+      ],
+      "fpr": 0.03333333333333333,
+      "fpr_ci95": [
+        0.015364790984832809,
+        0.0708043404086727
+      ],
+      "precision": 0.9347826086956522,
+      "f1": 0.8113207547169811,
+      "accuracy": 0.8666666666666667,
+      "roc_auc": 0.9475925925925925,
+      "median_delay_s": 4.118346038,
+      "p90_delay_s": 5.555858762
+    },
+    "k=6": {
+      "n": 300,
+      "tp": 80,
+      "fn": 40,
+      "fp": 5,
+      "tn": 175,
+      "recall": 0.6666666666666666,
+      "recall_ci95": [
+        0.5783110162063498,
+        0.7446825949874156
+      ],
+      "fpr": 0.027777777777777776,
+      "fpr_ci95": [
+        0.011922122033089549,
+        0.06336807044843389
+      ],
+      "precision": 0.9411764705882353,
+      "f1": 0.7804878048780487,
+      "accuracy": 0.85,
+      "roc_auc": 0.9475925925925925,
+      "median_delay_s": 4.2958616984999995,
+      "p90_delay_s": 5.566745401
+    }
+  },
+  "per_activity": {
+    "sit_to_fall": {
+      "true_label": "fall",
+      "n": 40,
+      "k1_alarm": 34,
+      "k1_rate": 0.85,
+      "k4_alarm": 27,
+      "k4_rate": 0.675,
+      "median_peak": 0.9883433282375336
+    },
+    "sit_to_stand": {
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_alarm": 0,
+      "k1_rate": 0.0,
+      "k4_alarm": 0,
+      "k4_rate": 0.0,
+      "median_peak": 0.0671443585306406
+    },
+    "sit_to_walk": {
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_alarm": 6,
+      "k1_rate": 0.2,
+      "k4_alarm": 0,
+      "k4_rate": 0.0,
+      "median_peak": 0.45693013072013855
+    },
+    "stand_to_fall": {
+      "true_label": "fall",
+      "n": 40,
+      "k1_alarm": 39,
+      "k1_rate": 0.975,
+      "k4_alarm": 35,
+      "k4_rate": 0.875,
+      "median_peak": 0.9906234741210938
+    },
+    "stand_to_sit": {
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_alarm": 1,
+      "k1_rate": 0.03333333333333333,
+      "k4_alarm": 0,
+      "k4_rate": 0.0,
+      "median_peak": 0.1079070083796978
+    },
+    "stand_to_walk": {
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_alarm": 5,
+      "k1_rate": 0.16666666666666666,
+      "k4_alarm": 4,
+      "k4_rate": 0.13333333333333333,
+      "median_peak": 0.5809786021709442
+    },
+    "walk_to_fall": {
+      "true_label": "fall",
+      "n": 40,
+      "k1_alarm": 35,
+      "k1_rate": 0.875,
+      "k4_alarm": 29,
+      "k4_rate": 0.725,
+      "median_peak": 0.9882334768772125
+    },
+    "walk_to_sit": {
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_alarm": 4,
+      "k1_rate": 0.13333333333333333,
+      "k4_alarm": 1,
+      "k4_rate": 0.03333333333333333,
+      "median_peak": 0.4636317789554596
+    },
+    "walk_to_stand": {
+      "true_label": "non_fall",
+      "n": 30,
+      "k1_alarm": 5,
+      "k1_rate": 0.16666666666666666,
+      "k4_alarm": 4,
+      "k4_rate": 0.13333333333333333,
+      "median_peak": 0.8613086342811584
+    }
+  },
+  "fall_directions": {
+    "back": {
+      "n": 25,
+      "k1_tp": 25,
+      "k1_recall": 1.0,
+      "k4_tp": 23,
+      "k4_recall": 0.92
+    },
+    "front": {
+      "n": 50,
+      "k1_tp": 46,
+      "k1_recall": 0.92,
+      "k4_tp": 40,
+      "k4_recall": 0.8
+    },
+    "side": {
+      "n": 45,
+      "k1_tp": 37,
+      "k1_recall": 0.8222222222222222,
+      "k4_tp": 28,
+      "k4_recall": 0.6222222222222222
+    }
+  },
+  "alignment_checks": [
+    {
+      "subject_code": "Subjek A",
+      "chunks": 51,
+      "elapsed_s": 568.5308790579998,
+      "stale_windows": 0,
+      "matched_trials": 60,
+      "total_trials": 60,
+      "matched_cal_movements": 10,
+      "median_abs_scored_win_diff": 0.0,
+      "max_abs_scored_win_diff": 4
+    },
+    {
+      "subject_code": "Subjek B",
+      "chunks": 44,
+      "elapsed_s": 419.7362380899999,
+      "stale_windows": 0,
+      "matched_trials": 37,
+      "total_trials": 37,
+      "matched_cal_movements": 10,
+      "median_abs_scored_win_diff": 1.0,
+      "max_abs_scored_win_diff": 2
+    },
+    {
+      "subject_code": "Subjek B",
+      "chunks": 22,
+      "elapsed_s": 194.70678573099985,
+      "stale_windows": 0,
+      "matched_trials": 23,
+      "total_trials": 23,
+      "matched_cal_movements": 0,
+      "median_abs_scored_win_diff": 0.0,
+      "max_abs_scored_win_diff": 2
+    },
+    {
+      "subject_code": "Subjek C",
+      "chunks": 67,
+      "elapsed_s": 539.6779864529999,
+      "stale_windows": 0,
+      "matched_trials": 60,
+      "total_trials": 60,
+      "matched_cal_movements": 10,
+      "median_abs_scored_win_diff": 1.0,
+      "max_abs_scored_win_diff": 3
+    },
+    {
+      "subject_code": "Subjek E",
+      "chunks": 59,
+      "elapsed_s": 580.087406608,
+      "stale_windows": 1,
+      "matched_trials": 60,
+      "total_trials": 60,
+      "matched_cal_movements": 10,
+      "median_abs_scored_win_diff": 0.0,
+      "max_abs_scored_win_diff": 3
+    },
+    {
+      "subject_code": "Subjek F",
+      "chunks": 64,
+      "elapsed_s": 484.70073344499997,
+      "stale_windows": 0,
+      "matched_trials": 60,
+      "total_trials": 60,
+      "matched_cal_movements": 10,
+      "median_abs_scored_win_diff": 0.0,
+      "max_abs_scored_win_diff": 3
+    }
+  ],
+  "telemetry": {
+    "total_published_windows": 17357,
+    "total_scored_windows": 15854,
+    "total_stale_windows": 1,
+    "front_end_median_ms": 5.57315,
+    "front_end_p90_ms": 11.24992,
+    "inference_median_ms": 0.608799,
+    "inference_p90_ms": 0.93567,
+    "total_compute_median_ms": 6.181949,
+    "publication_age_median_ms": 1298.4954539999999
+  }
+}

@@ -1,12 +1,4 @@
-"""Prepare and verify drop-in ``csi-live`` ONNX bundles for live evaluation.
-
-Creates three standalone ``--model-root`` bundles without touching ``artifacts/model/``
-or any tracked repository files:
-1. ``live_bundle_m4``: Final ``M4_mstcn_attn`` (full 10-dataset seed 42).
-2. ``live_bundle_m0``: Baseline ``M0_baseline_gru`` (full 10-dataset seed 42, for A/B replay).
-3. ``live_bundle_m4_unseen_subject_c``: LOPO ``subject_c``-held-out ``M4_mstcn_attn`` (seed 42),
-   never trained on Subject C's data, with a matching LOPO training-fold normalizer.
-"""
+"""Prepare and verify drop-in ``csi-live`` ONNX bundle for Lightweight Attention-GRU."""
 
 from __future__ import annotations
 
@@ -20,39 +12,18 @@ from pathlib import Path
 import numpy as np
 import onnx
 import onnxruntime as ort
-import polars as pl
-import torch
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "src"))
-sys.path.insert(0, str(ROOT))
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "src") not in sys.path:
+    sys.path.append(str(ROOT / "src"))
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-from experiments.io_fast import load_sequence_index_fast
-from experiments.models import (
-    PCSpecMSTCNAttnHead,
-    PCSpectrumFrontEnd,
-)
-from experiments.train_eval import (
-    DEFAULT_ROOT,
-    DURATION,
-    LOPO_FOLDS,
-    SIGNED_ROOT,
-    SPLIT_SEED,
-    TEST_FRACTION,
-    VALIDATION_FRACTION,
-)
-from fall_detection.analysis.sequence.training_data import (
-    SegmentStore,
-    fit_normalizer,
-    hold_out_dataset,
-    restrict_positives_to_bursts,
-    split_sequence_attempts,
-)
+from experiments.models import PCSpectrumFrontEnd
 from fall_detection.apps.live.detection import model_bundle_present
 
-THESIS_OUT = ROOT / "artifacts/summaries"
-FULL_10DS = THESIS_OUT / "full_10ds"
-SUBJECT_C_CKPT = THESIS_OUT / "checkpoints_lopo_winner/M4_mstcn_attn__subject_c__s42.pt"
+MODELS_DIR = ROOT / "artifacts/models"
+BUNDLE_ROOT = ROOT / "artifacts/live_bundle_attention_gru"
 
 FRONT_END_SPEC = {
     "kind": "pc_spectrum",
@@ -159,8 +130,7 @@ def _verify_bundle(model_root: Path) -> dict:
     }
 
 
-def _prepare_copy_bundle(name: str, source_onnx: Path, source_norm: Path) -> dict:
-    model_root = THESIS_OUT / name
+def _prepare_copy_bundle(model_root: Path, source_onnx: Path, source_norm: Path) -> dict:
     family_dir = model_root / "pcspec_gru"
     family_dir.mkdir(parents=True, exist_ok=True)
     dest_onnx = family_dir / "pcspec_gru-6s.onnx"
@@ -171,109 +141,12 @@ def _prepare_copy_bundle(name: str, source_onnx: Path, source_norm: Path) -> dic
     return _verify_bundle(model_root)
 
 
-def _fit_subject_c_lopo_normalizer(norm_path: Path) -> None:
-    cfg = LOPO_FOLDS["subject_c"]
-    datasets = tuple(
-        d
-        for d in (
-            "subject_b",
-            "subject_c",
-            "continuous_non_fall",
-            "subject_d",
-            "subject_a",
-            "empty_room",
-            "stand_subject_b",
-            "stand_subject_c",
-            "stand_subject_d",
-            "random_activity",
-        )
-    )
-    index, _ = load_sequence_index_fast(
-        SIGNED_ROOT, datasets=datasets, durations=(2, 4, 6), verify_files=False
-    )
-    base_split = split_sequence_attempts(
-        index,
-        seed=SPLIT_SEED,
-        test_fraction=TEST_FRACTION,
-        validation_fraction=VALIDATION_FRACTION,
-    ).filter(pl.col("duration") == DURATION)
-    fold_split = hold_out_dataset(
-        base_split, cfg["held_out"], keep_split=cfg["keep_split"]
-    )
-    bursts = pl.concat(
-        [
-            pl.read_parquet(DEFAULT_ROOT / d / "main_bursts.parquet").filter("found")
-            for d in datasets
-        ]
-    )
-    split_burst = restrict_positives_to_bursts(
-        fold_split, bursts, splits=("train", "validation")
-    )
-    normalizer = fit_normalizer(split_burst, SegmentStore())
-    normalizer.save(norm_path)
-
-
-def _export_subject_c_unseen_bundle() -> dict:
-    model_root = THESIS_OUT / "live_bundle_m4_unseen_subject_c"
-    family_dir = model_root / "pcspec_gru"
-    family_dir.mkdir(parents=True, exist_ok=True)
-    onnx_path = family_dir / "pcspec_gru-6s.onnx"
-    norm_path = family_dir / "normalizer-6s.npz"
-
-    if not SUBJECT_C_CKPT.is_file():
-        raise FileNotFoundError(f"Missing LOPO subject_c checkpoint: {SUBJECT_C_CKPT}")
-
-    print("Fitting LOPO subject_c-held-out training normalizer...", flush=True)
-    _fit_subject_c_lopo_normalizer(norm_path)
-
-    print("Exporting LOPO M4_mstcn_attn__subject_c__s42.pt to ONNX opset 18...", flush=True)
-    head = PCSpecMSTCNAttnHead(65, 64)
-    state = torch.load(SUBJECT_C_CKPT, map_location="cpu", weights_only=True)
-    head.load_state_dict(state)
-    head.eval()
-    export_head = head.export_head().cpu().eval()
-
-    dummy = torch.randn(2, 83, 65, dtype=torch.float32)
-    torch.onnx.export(
-        export_head,
-        (dummy,),
-        str(onnx_path),
-        dynamo=True,
-        external_data=False,
-        opset_version=18,
-        input_names=["input"],
-        output_names=["fall_logit"],
-        dynamic_shapes=({0: torch.export.Dim("batch", min=1, max=128)},),
-    )
-
-    # Parity check against PyTorch
-    sess = ort.InferenceSession(str(onnx_path), providers=["CPUExecutionProvider"])
-    rng = np.random.default_rng(123)
-    probe = rng.normal(size=(4, 83, 65)).astype(np.float32)
-    with torch.inference_mode():
-        expected = export_head(torch.from_numpy(probe)).numpy()
-    actual = sess.run(["fall_logit"], {"input": probe})[0]
-    max_err = float(np.max(np.abs(actual - expected)))
-    assert max_err < 1e-4, f"Unseen subject_c ONNX parity error too high: {max_err}"
-
-    _write_manifest(family_dir, onnx_path, norm_path)
-    info = _verify_bundle(model_root)
-    info["max_torch_vs_onnx_logit_err"] = max_err
-    return info
-
-
 def main() -> None:
-    """Create and verify all three drop-in live evaluation bundles."""
-    m4_src = FULL_10DS / "M4_mstcn_attn-6s.onnx"
-    m0_src = FULL_10DS / "M0_baseline_gru-6s.onnx"
-    norm_src = FULL_10DS / "normalizer-6s.npz"
-
-    results = {
-        "live_bundle_m4": _prepare_copy_bundle("live_bundle_m4", m4_src, norm_src),
-        "live_bundle_m0": _prepare_copy_bundle("live_bundle_m0", m0_src, norm_src),
-        "live_bundle_m4_unseen_subject_c": _export_subject_c_unseen_bundle(),
-    }
-    print(json.dumps(results, indent=2))
+    """Create and verify the drop-in csi-live bundle for Lightweight Attention-GRU."""
+    onnx_src = MODELS_DIR / "attention_gru-6s.onnx"
+    norm_src = MODELS_DIR / "normalizer-6s.npz"
+    result = _prepare_copy_bundle(BUNDLE_ROOT, onnx_src, norm_src)
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":

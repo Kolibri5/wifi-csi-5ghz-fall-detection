@@ -37,9 +37,11 @@ import torch.nn.functional as F
 from sklearn.metrics import average_precision_score, roc_auc_score
 from torch import nn
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "src"))
-sys.path.insert(0, str(ROOT))
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "src") not in sys.path:
+    sys.path.append(str(ROOT / "src"))
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 from experiments.io_fast import load_sequence_index_fast
 from experiments.models import (
@@ -428,7 +430,7 @@ def build_all_fold_caches(
         n_specs,
         tuple((len(s["train_wids"]), len(s["union_wids"])) for s in specs),
     )
-    cache_file = Path("/tmp/thesis_release_fold_caches_v1.pt")
+    cache_file = Path("/tmp/csi_fall_detection_fold_caches_v1.pt")
     wid_to_slot: list[dict[int, int]] = [
         {wid: pos for pos, wid in enumerate(s["union_wids"])} for s in specs
     ]
@@ -2162,7 +2164,7 @@ def run_full_10ds_and_export(
         }
 
     manifest = {
-        "source": "thesis_release",
+        "source": "csi_fall_detection",
         "winner": winner_name,
         "recipe": asdict(winning_recipe),
         "normalizer_sha256": hashlib.sha256(norm_path.read_bytes()).hexdigest(),
